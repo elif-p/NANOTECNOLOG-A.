@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Medicina con Nanotecnología - Información</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #1a001a; /* negro oscuro */
+      color: #ffffff;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+    }
+    header {
+      background-color: #660066; /* morado */
+      padding: 20px;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2em;
+      color: #ffffff;
+    }
+    main {
+      padding: 20px;
+      max-width: 900px;
+      margin: 0 auto;
+      flex: 1;
+      position: relative;
+    }
+    section {
+      margin-bottom: 40px;
+      text-align: center;
+    }
+    h2 {
+      color: #cc99ff; /* morado claro */
+      margin-bottom: 15px;
+    }
+    p {
+      line-height: 1.6;
+      font-size: 1.1em;
+      margin-bottom: 15px;
+      text-align: justify;
+    }
+    .imagen-parrafo {
+      max-width: 80%;
+      height: auto;
+      border-radius: 10px;
+      margin-top: 10px;
+      border: 2px solid #660066;
+    }
+    /* Contenedor de botones */
+    .btn-container {
+      display: flex;
+      justify-content: space-between;
+      width: 90%;
+      max-width: 900px;
+      position: absolute;
+      bottom: 60px; /* más arriba del footer */
+      left: 50%;
+      transform: translateX(-50%);
+    }
+    .btn-next, .btn-back {
+      padding: 12px 25px;
+      background-color: #660066;
+      color: #ffffff;
+      text-decoration: none;
+      font-weight: bold;
+      border-radius: 8px;
+      transition: background-color 0.3s, transform 0.3s;
+    }
+    .btn-next:hover, .btn-back:hover {
+      background-color: #cc99ff;
+      color: #1a001a;
+      transform: translateY(-3px);
+    }
+    footer {
+      background-color: rgba(26, 26, 26, 0.8); /* casi transparente */
+      color: #ffffff;
+      text-align: center;
+      padding: 10px;
+      font-size: 0.9em;
+      border-top: 1px solid #660066;
+    }
+
+    @media (max-width: 600px) {
+      .btn-container {
+        flex-direction: column;
+        gap: 10px;
+        position: static;
+        transform: none;
+        margin: 20px auto;
+      }
+      .btn-next, .btn-back {
+        width: 100%;
+        font-size: 1em;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Medicina con Nanotecnología</h1>
+  </header>
+
+  <main>
+    <!-- Información General -->
+    <section>
+      <h2>Información General</h2>
+      <p>
+        La nanomedicina es la aplicación de la nanotecnología en el ámbito médico. Permite diseñar dispositivos, moléculas y terapias a escala nanométrica, lo que mejora la precisión en el diagnóstico y tratamiento de enfermedades.
+      </p>
+      <p>
+        La nanotecnología en la medicina, conocida como nanomedicina, aplica la manipulación de materiales a escala nanométrica (1 a 100 nm) para desarrollar diagnósticos más tempranos y tratamientos más precisos y personalizados. Su aplicación abarca desde la administración dirigida de fármacos y la medicina regenerativa, hasta el desarrollo de biosensores para el monitoreo continuo de la salud. El objetivo es crear soluciones más eficientes, menos invasivas y con propiedades mejoradas en comparación con los métodos convencionales.
+      </p>
+      <p>
+        A pesar de su gran potencial, la nanomedicina enfrenta desafíos importantes, como garantizar la biocompatibilidad de los nanomateriales para evitar respuestas inmunitarias y superar las complejidades técnicas y éticas para su implementación clínica generalizada.
+      </p>
+      <img src="imagenes/img1.jpg" alt="Información General" class="imagen-parrafo">
+    </section>
+
+    <!-- Avances -->
+    <section>
+      <h2>Avances</h2>
+      <p>
+        Actualmente, la nanomedicina ha permitido desarrollar sistemas de liberación de fármacos que atacan únicamente las células enfermas, reduciendo efectos secundarios. También se han creado nanosensores capaces de detectar enfermedades en etapas tempranas.
+      </p>
+      <p>
+        La nanotecnología está revolucionando la medicina al permitir diagnósticos más precisos, tratamientos personalizados y terapias más eficaces. Sus aplicaciones incluyen la creación de nanosensores para la detección temprana, el diseño de "nanodrogas" para liberar fármacos directamente en las células objetivo y la fabricación de biomateriales inteligentes para la reparación de tejidos.
+      </p>
+      <p>
+        <strong>Detección temprana:</strong> Los nanosensores y puntos cuánticos pueden detectar biomarcadores de enfermedades a concentraciones muy bajas, permitiendo diagnósticos más rápidos y precisos.<br>
+        <strong>Mejora de imágenes:</strong> Las nanopartículas pueden mejorar la resolución de las imágenes médicas, facilitando la identificación de enfermedades como el cáncer.<br>
+        <strong>Teranóstico:</strong> Se desarrollan dispositivos que combinan la imagen diagnóstica y la liberación del fármaco en un solo paso, como se ve en el caso de nanopartículas funcionales.
+      </p>
+      <img src="imagenes/img2.jpg" alt="Avances de la Nanomedicina" class="imagen-parrafo">
+    </section>
+
+    <!-- Futuro -->
+    <section>
+      <h2>Futuro</h2>
+      <p>
+        El futuro de la medicina con nanotecnología promete tratamientos totalmente personalizados, regeneración de tejidos dañados mediante nanomateriales, y terapias capaces de atacar enfermedades genéticas a nivel molecular, revolucionando la forma en que entendemos la salud.
+      </p>
+      <p>
+        El futuro de la nanomedicina busca tratamientos más precisos, personalizados y menos invasivos. Esto se logrará a través de la entrega de fármacos directamente a las células afectadas, la reparación de tejidos a nivel molecular, y el uso de nanorobots para diagnóstico y tratamiento interno.
+      </p>
+      <p>
+        <strong>Aplicaciones clave:</strong><br>
+        Medicina personalizada: tratamientos únicos dirigidos al ADN de cada paciente.<br>
+        Diagnóstico: detección temprana y creación de imágenes más precisas.<br>
+        Entrega de fármacos: nanopartículas que transportan medicamentos directamente a las células enfermas.<br>
+        Reparación de tejidos: regeneración a nivel celular.<br>
+        Nanorobots: monitoreo del cuerpo, administración de tratamientos específicos y neutralización de toxinas.
+      </p>
+      <img src="imagenes/img10.jpg" alt="Futuro de la Nanomedicina" class="imagen-parrafo">
+    </section>
+
+    <!-- Contenedor de botones -->
+    <div class="btn-container">
+      <a href="index.html" class="btn-back">Retroceder</a>
+      <a href="pagina2.html" class="btn-next">Siguiente página</a>
+    </div>
+  </main>
+
+  <footer>
+    © 2025 Celina Azucena - Sección 2-1
+  </footer>
+
+</body>
+</html>

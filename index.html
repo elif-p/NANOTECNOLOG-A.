@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Medicina con Nanotecnología</title>
+  <style>
+    /* Estilo general */
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #6a0dad, #000000);
+      color: #ffffff;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+      text-align: center;
+    }
+
+    header {
+      padding: 50px 20px 20px;
+    }
+
+    header h1 {
+      font-size: 3em;
+      margin-bottom: 10px;
+      color: #00ffcc;
+      text-shadow: 2px 2px 8px #000;
+    }
+
+    header p {
+      font-size: 1.2em;
+      color: #e0e0e0;
+    }
+
+    /* Contenedor de robots */
+    .robots-container {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-wrap: nowrap;
+      gap: 50px;
+      margin: 50px auto;
+      padding: 0 20px;
+      overflow-x: auto;
+      max-width: 100%;
+    }
+
+    .robots-container::-webkit-scrollbar {
+      display: none;
+    }
+
+    .robot {
+      flex: 0 0 auto;
+      width: 130px;
+      height: 190px;
+      background: #1a1a1a;
+      border-radius: 20px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: flex-start;
+      padding-top: 15px;
+      color: #00ffcc;
+      text-decoration: none;
+      font-weight: bold;
+      text-transform: capitalize;
+      transition: transform 0.3s, box-shadow 0.3s;
+      box-shadow: 0 0 20px #6a0dad80;
+    }
+
+    .robot:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 0 30px #00ffcc;
+    }
+
+    .robot .head {
+      width: 60px;
+      height: 60px;
+      background: #00ffcc;
+      border-radius: 50%;
+      position: relative;
+      margin-bottom: 10px;
+    }
+
+    .robot .head::before,
+    .robot .head::after {
+      content: "";
+      position: absolute;
+      width: 12px;
+      height: 12px;
+      background: #1a1a1a;
+      border-radius: 50%;
+      top: 20px;
+    }
+
+    .robot .head::before {
+      left: 12px;
+    }
+
+    .robot .head::after {
+      right: 12px;
+    }
+
+    .robot .body {
+      width: 40px;
+      height: 80px;
+      background: #00ffcc;
+      border-radius: 10px;
+      margin-bottom: 10px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 15px;
+      background-color: rgba(26, 26, 26, 0.8);
+      margin-top: auto;
+      font-size: 0.9em;
+      color: #cccccc;
+      border-top: 1px solid #6a0dad;
+    }
+
+    /* --- RESPONSIVE --- */
+    @media (max-width: 768px) {
+      header h1 {
+        font-size: 2em;
+      }
+
+      .robots-container {
+        flex-wrap: nowrap;
+        gap: 30px;
+        overflow-x: auto;
+      }
+
+      .robot {
+        width: 110px;
+        height: 170px;
+      }
+    }
+
+    @media (max-width: 480px) {
+      header h1 {
+        font-size: 1.6em;
+      }
+
+      header p {
+        font-size: 1em;
+      }
+
+      .robots-container {
+        gap: 20px;
+        padding: 0 10px;
+      }
+
+      .robot {
+        width: 100px;
+        height: 150px;
+      }
+
+      .robot .head {
+        width: 50px;
+        height: 50px;
+      }
+
+      .robot .body {
+        width: 35px;
+        height: 70px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Medicina con Nanotecnología</h1>
+    <p>Innovación y salud al alcance de la tecnología</p>
+  </header>
+
+  <div class="robots-container">
+    <a href="pagina1.html" class="robot">
+      <div class="head"></div>
+      <div class="body"></div>
+      <span>nanomedicina</span>
+    </a>
+    <a href="pagina2.html" class="robot">
+      <div class="head"></div>
+      <div class="body"></div>
+      <span>Cuadro de información</span>
+    </a>
+    <a href="pagina3.html" class="robot">
+      <div class="head"></div>
+      <div class="body"></div>
+      <span>Video y enlaces</span>
+    </a>
+  </div>
+
+  <footer>
+    © 2025 Celina Azucena - Sección 2-1
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CUADRO DE INFORMACION</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #6a0dad, #000000);
+      color: #fff;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+      padding: 20px;
+      text-align: center;
+    }
+
+    h1 {
+      margin-top: 30px;
+      font-size: 2.5em;
+      color: #00ffcc;
+      text-shadow: 2px 2px 8px #000;
+    }
+
+    .info-table {
+      width: 90%;
+      max-width: 900px;
+      margin: 40px auto;
+      border-collapse: collapse;
+      background-color: rgba(26, 26, 26, 0.85);
+      border-radius: 15px;
+      overflow: hidden;
+      box-shadow: 0 0 30px #6a0dad80;
+    }
+
+    .info-table th,
+    .info-table td {
+      padding: 15px;
+      border-bottom: 1px solid #444;
+      text-align: left;
+      font-size: 1em;
+      color: #e0e0e0;
+    }
+
+    .info-table th {
+      background-color: #1a1a1a;
+      color: #00ffcc;
+      font-size: 1.1em;
+    }
+
+    .info-table tr:last-child td {
+      border-bottom: none;
+    }
+
+    .info-table td:first-child {
+      font-weight: bold;
+      color: #ffcc66;
+      width: 200px;
+    }
+
+    .btn-container {
+      display: flex;
+      justify-content: space-between;
+      width: 90%;
+      max-width: 900px;
+      margin: 20px auto 10px auto;
+    }
+
+    .btn-next,
+    .btn-back {
+      padding: 12px 30px;
+      font-size: 1.2em;
+      color: #000;
+      background-color: #00ffcc;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: transform 0.3s, background-color 0.3s;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .btn-next:hover,
+    .btn-back:hover {
+      transform: translateY(-5px);
+      background-color: #ffcc00;
+    }
+
+    footer {
+      text-align: center;
+      padding: 15px;
+      background-color: #1a1a1a;
+      margin-top: auto;
+      font-size: 0.9em;
+      color: #ccc;
+      opacity: 0.85; /* casi transparente */
+      width: 100%;
+    }
+
+    @media (max-width: 600px) {
+      .info-table th,
+      .info-table td {
+        font-size: 0.9em;
+        padding: 10px;
+      }
+
+      .btn-container {
+        flex-direction: column;
+        gap: 10px;
+      }
+
+      .btn-next,
+      .btn-back {
+        width: 100%;
+        font-size: 1em;
+      }
+    }
+  </style>
+</head>
+<body>
+  <h1>Cuadro de información nanotecnologia</h1>
+
+  <main>
+    <table class="info-table">
+      <tr>
+        <th>Características</th>
+        <th>Descripción</th>
+      </tr>
+      <tr>
+        <td>Definición</td>
+        <td>Uso de nanotecnología en la medicina para diagnóstico, tratamiento y prevención de enfermedades a nivel molecular.</td>
+      </tr>
+      <tr>
+        <td>Sujetos</td>
+        <td>Pacientes, médicos e investigadores que interactúan con tecnologías nanotecnológicas en salud.</td>
+      </tr>
+      <tr>
+        <td>Finalidad</td>
+        <td>Mejorar la precisión de tratamientos, reducir efectos secundarios y aumentar la eficiencia médica.</td>
+      </tr>
+      <tr>
+        <td>Ejemplo de aplicaciones</td>
+        <td>Nanopartículas para administración de fármacos, biosensores para detección temprana de enfermedades, terapias celulares avanzadas.</td>
+      </tr>
+      <tr>
+        <td>Principio rector</td>
+        <td>Optimización del cuidado de la salud y minimización de riesgos mediante tecnologías avanzadas.</td>
+      </tr>
+      <tr>
+        <td>Régimen normativo</td>
+        <td>Regulación ética y legal sobre el uso de nanotecnología en medicina y biotecnología.</td>
+      </tr>
+      <tr>
+        <td>Ejemplos de ramas</td>
+        <td>Nanomedicina, nanobiotecnología, farmacología nanométrica, diagnóstico molecular.</td>
+      </tr>
+    </table>
+
+    <div class="btn-container">
+      <a href="pagina1.html" class="btn-back">Retroceder</a>
+      <a href="pagina3.html" class="btn-next">Siguiente página</a>
+    </div>
+  </main>
+
+  <footer>
+    © 2025 Celina Azucena - Sección 2-1
+  </footer>
+</body>
+</html>
